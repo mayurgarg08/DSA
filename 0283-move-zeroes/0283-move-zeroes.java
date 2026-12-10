@@ -1,8 +1,8 @@
 class Solution {
-    private void swap(int[] a, int i, int j) {
-        int temp = a[i];
-        a[i] = a[j];
-        a[j] = temp;
+    private void swap(int[] nums, int i, int j) {
+        int temp = nums[i];
+        nums[i] = nums[j];
+        nums[j] = temp;
     }
     public void moveZeroes(int[] a) {
         int n = a.length;
@@ -16,7 +16,7 @@ class Solution {
         if(j == -1) return;
         for(int i = j+1; i < n; i++) {
             if(a[i] != 0) {
-                swap(a, j, i);
+                swap(a, i, j);
                 j++;
             }
         }
