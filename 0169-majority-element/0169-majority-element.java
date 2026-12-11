@@ -1,23 +1,24 @@
 class Solution {
     public int majorityElement(int[] nums) {
        int n = nums.length;
-       int count = 0;
        int el = -1;
-        for(int i = 0; i < n; i++) {
-            if(count == 0) {
-                el = nums[i];
-                count = 1;
-            } else if(el == nums[i]) {
-                count++;
-            } else count--;
+       int count = 0;
+       for(int i = 0; i < n; i++) {
+        if(count == 0) {
+            el = nums[i];
+            count++;
+        } else if(nums[i] == el) count++;
+        else {
+            count--;
         }
-        int freq = 0;
-        for(int i = 0; i < n; i++) {
-           if(nums[i] == el) freq++;
-         }
-         if(freq > (n/2)) {
-            return el;
-         }
-         return -1;
+       }
+       int count2 = 0;
+       for(int i = 0; i < n; i++) {
+            if(nums[i] == el) {
+                count2++;
+            }
+       }
+       if(count2 > n/2) return el;
+       return -1;
     }
 }
