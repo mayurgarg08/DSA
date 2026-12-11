@@ -5,9 +5,9 @@ class Solution {
         int sum = 0;
         for(int i = 0; i < n; i++) {
             sum += nums[i];
-            maxSum = Math.max(sum, maxSum);
+            maxSum = Math.max(maxSum, sum);
             if(sum < 0) sum = 0;
         }
-        return maxSum == Integer.MIN_VALUE? 0: maxSum;
+        return maxSum == Integer.MIN_VALUE? 0 : maxSum;
     }
 }
