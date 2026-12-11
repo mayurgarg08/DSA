@@ -1,35 +1,38 @@
 class Solution {
-    private void swap(int i, int j, int[] nums) {
+    private void swap(int[] nums, int i, int j) {
         int temp = nums[i];
         nums[i] = nums[j];
         nums[j] = temp;
     }
-    private void reverse(int i, int j, int[] nums) {
+    private void reverse(int[] nums, int i, int j) {
         while(i < j) {
-            swap(i, j, nums);
+            swap(nums, i, j);
             i++;
             j--;
         }
     }
     public void nextPermutation(int[] nums) {
-        int n = nums.length;
-        int idx = -1;
-        for(int i = n-2; i >= 0; i--) {
-             if(nums[i] < nums[i+1]) {
-                idx = i;
-                break;
-             }
-        } 
-        if(idx == -1) {
-            reverse(0, n-1, nums);
-            return;
+       int n = nums.length;
+       int index = -1;
+       int smallest = nums[n-1];
+       for(int i = n-2; i >= 0; i--) {
+         if(nums[i] < nums[i+1]) {
+            index = i;
+            break;
+         } 
+       }
+       if(index == -1) {
+          reverse(nums, 0, n-1);
+          return;
+       }
+       for(int i = n-1; i > index; i--) {
+        if(nums[i] > nums[index]) {
+           swap(nums, i, index);
+           reverse(nums, index+1, n-1);
+           break;
         }
-        for(int i = n-1; i >= 0; i--) {
-            if(nums[i] > nums[idx]) {
-                swap(idx, i, nums);
-                reverse(idx+1, n-1, nums);
-                return;
-            }
-        }
+       }
+       
+       return;
     }
 }
