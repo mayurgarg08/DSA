@@ -142,6 +142,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0070-climbing-stairs](https://github.com/mayurgarg08/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/mayurgarg08/DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/mayurgarg08/DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/mayurgarg08/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/mayurgarg08/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mayurgarg08/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mayurgarg08/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -310,6 +311,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0088-merge-sorted-array](https://github.com/mayurgarg08/DSA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/mayurgarg08/DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/mayurgarg08/DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/mayurgarg08/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/mayurgarg08/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mayurgarg08/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mayurgarg08/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
