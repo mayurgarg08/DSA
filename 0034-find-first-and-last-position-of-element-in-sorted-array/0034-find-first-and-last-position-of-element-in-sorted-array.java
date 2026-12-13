@@ -1,4 +1,4 @@
-class Solution {
+class Solution { 
     private int first(int[] nums, int x) {
           int ans = -1;
           int low = 0;
