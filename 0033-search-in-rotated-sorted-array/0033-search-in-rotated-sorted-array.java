@@ -7,7 +7,13 @@ class Solution {
             int mid = (start + end)/2;
             if(nums[mid] == target) {
               return mid;
-            } else if(nums[start] <= nums[mid]) {
+            } 
+            if(nums[start] == nums[mid] && nums[mid] == nums[end]) {
+               start++;
+               end--;
+               continue;
+            }
+            else if(nums[start] <= nums[mid]) {
                 if(target >= nums[start] && target < nums[mid]) {
                     end = mid-1;
                 } else {
