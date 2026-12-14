@@ -1,29 +1,29 @@
 class Solution {
     public boolean search(int[] nums, int target) {
        int n = nums.length;
-       int low = 0;
-       int high = n-1;
-       while(low <= high) {
-        int mid = (low+high)/2;
-        if(nums[mid] == target) return true;
-          if(nums[low] == nums[mid] && nums[mid] == nums[high]) {
-            low++;
-            high--;
-            continue;
+       int start = 0;
+       int end = n-1;
+       while(start <= end) {
+          int mid = (start+end)/2;
+          if(nums[mid] == target) return true;
+          if(nums[start] == nums[mid] && nums[mid] == nums[end]) {
+                start++;
+                end--;
+                continue;
           }
-         else if(nums[low] <= nums[mid]) {
-            if(target <= nums[mid] && target >= nums[low]) {
-                high = mid-1;
+          else if(nums[mid] >= nums[start]) {
+            if(target >= nums[start] && target < nums[mid]) {
+                end = mid-1;
             } else {
-                low = mid+1;
+                start = mid+1;
             }
-        } else {
-            if(target >= nums[mid] && target <= nums[high]) {
-                low = mid+1;
+          } else {
+            if(target > nums[mid] && target <= nums[end]) {
+                start = mid+1;
             } else {
-                high = mid-1;
+                end = mid-1;
             }
-        }
+          }
        }
        return false;
     }
