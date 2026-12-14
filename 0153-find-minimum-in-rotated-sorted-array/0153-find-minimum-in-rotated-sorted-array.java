@@ -1,19 +1,20 @@
 class Solution {
     public int findMin(int[] nums) {
         int n = nums.length;
-        int low = 0;
-        int high = n-1;
+        int start = 0;
+        int end = n-1;
         int lowest = Integer.MAX_VALUE;
-        while(low <= high) {
-            int mid = (low + high)/2;
-            if(nums[low] <= nums[mid]) {
-                lowest = Math.min(lowest, nums[low]);
-                low = mid+1;
+        while(start <= end) {
+            int mid = start + (end - start) / 2;
+            if(nums[start] <= nums[mid]) {
+                lowest = Math.min(nums[start], lowest);
+                start = mid + 1;
             } else {
                 lowest = Math.min(lowest, nums[mid]);
-                high = mid-1;
+                end = mid-1;
             }
         }
+
         return lowest;
     }
 }
