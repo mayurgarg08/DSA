@@ -512,6 +512,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0050-powx-n](https://github.com/mayurgarg08/DSA/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/mayurgarg08/DSA/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/mayurgarg08/DSA/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/mayurgarg08/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mayurgarg08/DSA/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/mayurgarg08/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/mayurgarg08/DSA/tree/master/0189-rotate-array) |
@@ -563,6 +564,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0033-search-in-rotated-sorted-array](https://github.com/mayurgarg08/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mayurgarg08/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/mayurgarg08/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/mayurgarg08/DSA/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/mayurgarg08/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mayurgarg08/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mayurgarg08/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -1125,4 +1127,8 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/mayurgarg08/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mayurgarg08/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
