@@ -11,49 +11,45 @@
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
         ListNode dummy = new ListNode(-1);
-        ListNode ptr = dummy;
+        if(l1 == null) return l2;
+        if(l2 == null) return l1;
+        ListNode ptr1 = l1;
+        ListNode ptr2 = l2;
         int carry = 0;
-        while(l1 != null && l2 != null) {
-            int sum = l1.val + l2.val;
+        ListNode lastNode = dummy;
+        while(ptr1 != null && ptr2 != null) {
+            int sum = ptr1.val + ptr2.val;
             sum += carry;
-            carry = 0;
-            if(sum >= 10) {
-                carry = sum/10;
-                sum = sum%10;
-            }
-            ListNode temp = new ListNode(sum);
-            ptr.next = temp;
-            ptr = ptr.next;
-            l1 = l1.next;
-            l2 = l2.next;
+            carry = sum / 10;
+            if(sum >= 10) sum = sum%10;
+            ListNode newNode = new ListNode(sum);
+            lastNode.next = newNode;
+            lastNode = newNode;
+
+            ptr1 = ptr1.next;
+            ptr2 = ptr2.next;
         }
-        while(l1 != null) {
-            int sum = l1.val + carry;
-            carry = 0;
-            if(sum >= 10) {
-                carry = sum/10;
-                sum = sum%10;
-            }
-            ListNode temp = new ListNode(sum);
-            ptr.next = temp;
-            ptr = ptr.next;
-            l1 = l1.next;
+        while(ptr1 != null) {
+            int sum = carry + ptr1.val;
+            carry = sum/10;
+            if(sum >= 10) sum = sum%10;
+            ListNode newNode = new ListNode(sum);
+            lastNode.next = newNode;
+            lastNode = newNode;
+            ptr1 = ptr1.next; 
         }
-        while(l2 != null) {
-            int sum = l2.val + carry;
-            carry = 0;
-            if(sum >= 10) {
-                carry = sum/10;
-                sum = sum%10;
-            }
-            ListNode temp = new ListNode(sum);
-            ptr.next = temp;
-            ptr = ptr.next;
-            l2 = l2.next;
+        while(ptr2 != null) {
+            int sum = carry + ptr2.val;
+            carry = sum/10;
+            if(sum >= 10) sum = sum%10;
+            ListNode newNode = new ListNode(sum);
+            lastNode.next = newNode;
+            lastNode = newNode;
+            ptr2 = ptr2.next;
         }
         if(carry > 0) {
             ListNode temp = new ListNode(carry);
-            ptr.next = temp;
+            lastNode.next = temp;
         }
         return dummy.next;
     }
