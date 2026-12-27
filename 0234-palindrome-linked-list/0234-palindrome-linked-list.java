@@ -22,16 +22,18 @@ class Solution {
     }
     public boolean isPalindrome(ListNode head) {
        ListNode slow = head;
-       ListNode fast = head.next;
+       ListNode fast = head;
        while(fast != null && fast.next != null) {
-         slow = slow.next;
          fast = fast.next.next;
-       }
-       ListNode newHead = reverseLL(slow.next);
+         slow = slow.next;
+       } 
+       ListNode reverseHead = reverseLL(slow);
        ListNode ptr1 = head;
-       ListNode ptr2 = newHead;
+       ListNode ptr2 = reverseHead;
        while(ptr1 != null && ptr2 != null) {
-          if(ptr1.val != ptr2.val) return false;
+          if(ptr1.val != ptr2.val) {
+            return false;
+          }
           ptr1 = ptr1.next;
           ptr2 = ptr2.next;
        }
