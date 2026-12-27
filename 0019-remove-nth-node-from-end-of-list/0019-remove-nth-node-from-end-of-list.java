@@ -18,7 +18,7 @@ class Solution {
             first = first.next;
             n--;
         }
-         if (first == null) {
+        if(first == null) {
             return head.next;
         }
         while(first != null && first.next != null) {
@@ -26,6 +26,6 @@ class Solution {
             second = second.next;
         }
         if(second.next != null) second.next = second.next.next;
-         return head;
+        return head;
     }
 }
