@@ -19,32 +19,35 @@ class Solution {
             curr = next;
         }
         return prev;
-    } 
+    }
     public ListNode reverseKGroup(ListNode head, int k) {
-        ListNode ptr = head;
-        ListNode temp = head;
-        ListNode last = null;
-        int count = 0;
-        while(temp != null) {
-            ++count;
-            if(count % k == 0) {
-               ListNode next = temp.next;
-               temp.next = null;
+        if(head == null || k == 1) return head;
+        ListNode curr = head;
+        ListNode temp = curr;
+        ListNode prev = null;
+        ListNode newHead = null;
+        
+        while(curr != null) {
+          int count = 1;
+          while(count < k && curr != null) {
+            count++;
+            curr = curr.next;
+          }
+          if(curr == null) break;
 
-               ListNode newHead = reverseLL(ptr);
-               if(last != null) {
-                  last.next = newHead;
-               } else {
-                   head = newHead;
-               }
-               ptr.next = next;
-               last = ptr;
-               ptr = next;
-               temp = next;
-            } else {
-                temp = temp.next;
-            }
+          ListNode next = curr.next;
+          curr.next = null;
+          ListNode reversedHead = reverseLL(temp);
+          if(newHead == null) {
+            newHead = reversedHead;
+          } else {
+            prev.next = reversedHead;
+          }
+          temp.next = next;
+          prev = temp;
+          temp = next;
+          curr = next;
         }
-        return head;
+        return newHead;
     }
 }
