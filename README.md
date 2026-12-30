@@ -265,6 +265,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0680-valid-palindrome-ii](https://github.com/mayurgarg08/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/mayurgarg08/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0767-reorganize-string](https://github.com/mayurgarg08/DSA/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/mayurgarg08/DSA/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/mayurgarg08/DSA/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/mayurgarg08/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [0984-string-without-aaa-or-bbb](https://github.com/mayurgarg08/DSA/tree/master/0984-string-without-aaa-or-bbb) |
@@ -376,6 +377,7 @@ Arrays, strings, two pointers, sliding window, hashing, binary search, stacks an
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/mayurgarg08/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0733-flood-fill](https://github.com/mayurgarg08/DSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/mayurgarg08/DSA/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/mayurgarg08/DSA/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/mayurgarg08/DSA/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/mayurgarg08/DSA/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/mayurgarg08/DSA/tree/master/0907-sum-of-subarray-minimums) |
