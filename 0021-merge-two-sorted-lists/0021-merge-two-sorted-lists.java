@@ -13,23 +13,28 @@ class Solution {
        if(list1 == null) return list2;
        if(list2 == null) return list1;
        ListNode dummy = new ListNode(-1);
+       ListNode ptr1 = list1;
+       ListNode ptr2 = list2;
        ListNode ptr = dummy;
-       while(list1 != null && list2 != null) {
-         if(list1.val <= list2.val) {
-            ptr.next = list1;
-            list1 = list1.next;
+       while(ptr1 != null && ptr2 != null) {
+            if(ptr1.val <= ptr2.val) {
+               ptr.next = ptr1;
+               ptr1 = ptr1.next;
+            } else {
+               ptr.next = ptr2;
+               ptr2 = ptr2.next;
+            }
             ptr = ptr.next;
-         } else {
-            ptr.next = list2;
-            list2 = list2.next;
-            ptr = ptr.next;
-         }
        }
-       if(list1 != null) {
-        ptr.next = list1;
-       } 
-       if(list2 != null) {
-        ptr.next = list2;
+       while(ptr1 != null) {
+          ptr.next = ptr1;
+          ptr = ptr.next;
+          ptr1 = ptr1.next;
+       }
+       while(ptr2 != null) {
+          ptr.next = ptr2;
+          ptr = ptr.next;
+          ptr2 = ptr2.next;
        }
        return dummy.next;
     }
